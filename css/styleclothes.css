@@ -1,0 +1,265 @@
+.navbar {
+    background-color: rgba(55, 155, 168, 0.516);
+}
+
+.navbar a {
+    font-size: 16px; /* atau ukuran sesuai keinginan */
+}
+
+.background {
+    background-image: url(../img/bg-clothes.jpeg); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-position: center;
+    width: 100%;
+    height: 70vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.ctg {
+    margin-top: 25rem;
+    margin-bottom: 2rem;
+}
+
+.ctg .button a {
+    background-color: rgba(55, 155, 168, 0.516);
+}
+
+.hdr {
+    background-color: rgba(164, 136, 52, 0.47);
+    text-align: center;
+    border-radius: 10px;
+    
+}
+
+.wrap {
+    position: absolute;
+    top: 27vh;
+    left: 0;
+    z-index: -1;
+}
+
+.typografi {
+    font-family: "Playwrite IN", cursive;
+    font-optical-sizing: auto;
+}
+
+.most .typografi .h3 {
+    color: rgba(164, 136, 52, 0.47);
+} 
+
+.test .card{
+    background-color: rgba(55, 155, 168, 0.516);
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.card img {
+    background-color: white;
+    border-radius: 5px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+}
+
+.tops .h3 {
+    margin-top: 10rem;
+}
+
+.atas {
+    margin: 70px 20px 30px 20px;
+}
+
+.paralax  {
+    margin-top: 6rem;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    font-size: 18px;
+    color: #fff;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    padding: 40px 60px;
+}
+
+.parallax-bg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 130%;
+    height: 100%;
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-position: center;
+}
+
+.swiper-slide .text {
+    max-width: 600px;
+}
+
+.wrap-footer {
+    background-color: rgba(164, 136, 52, 0.47);
+
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    margin: -3rem 20px 0px 20px;    
+
+}
+
+.outside {
+    padding-top: 3rem;
+    /* padding-bottom: 3rem; */
+    /* margin-bottom: -100rem; */
+    margin-bottom: 0;
+}
+
+.fastnavi {
+    text-decoration: none;
+}
+
+
+footer .row .container {
+    border-style: solid;
+    border-color: #ffffff00;
+    border-radius: 30px;
+    padding: 10px;
+    /* transition: transform 0.3s ease, box-shadow 0.3s ease; */
+    align-items: center;
+}
+
+/* footer .row .container:hover {
+    transform: scale(1.01);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+} */
+
+.social i {
+    border-style: solid;
+    border-color: #ffffff00;
+    border-radius: 50%;
+    padding: 2px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social i:hover {
+    transform: scale(1.10);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+}
+
+.footer-bg-text {
+    color: rgba(55, 155, 168, 0.516);
+    /* border-radius: 40px; */
+    font-weight: 900;
+    font-size: 100px;
+    text-align: center;
+    font-family: "Playwrite IN", cursive;
+    font-optical-sizing: auto;
+}
+
+
+
+@media (max-width: 1336px) {
+      .background {
+     height: 65vh;
+  }
+
+}
+
+@media (max-width: 767px) {
+  .footer-bg-text {
+    font-size: 500;
+    font-size: 70px;
+  }
+
+  .txt {
+    font-size: 1px;
+  }
+
+  .background {
+     height: 60vh;
+  }
+
+}
+
+
+@media (max-width: 575px) {
+  .footer-bg-text {
+    font-size: 300;
+    font-size: 50px;
+  }
+  .wrap-footer {
+    margin: -1.70rem 0px 0px 0px;  
+    padding-bottom: 2rem;
+  }
+
+  .background {
+     height: 63vh;
+  }
+
+  /* .p .left {
+    display: flex;
+    justify-content: end;
+} */
+
+}
+
+
+.left span{
+    background-color: rgb(160, 42, 42);
+    border-radius: 5px;
+}
+
+.sepro {
+    background-color: aliceblue;
+    color: black;
+}
+
+/* .txt {
+    font-size: 15px;
+} */
+
+.card {
+    background-color:  rgba(55, 155, 168, 0.516);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    background-color:  rgba(41, 133, 145, 0.564);
+    transform: translateY(-5px);
+
+}
+
+.txt {
+  font-size: 15px;
+}
+
+.social i {
+    border-radius: 50%;
+    padding: 2px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.social i:hover {
+    transform: scale(1.2);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    background-color: rgba(255, 255, 255, 0.1);
+}

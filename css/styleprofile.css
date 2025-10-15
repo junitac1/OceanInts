@@ -1,0 +1,107 @@
+.navbar {
+    background-color: rgba(55, 155, 168, 0.516);
+}
+
+.fixed-bottom {
+    text-align: center;
+    background-color: rgba(164, 136, 52, 0.47);
+    padding-bottom: 5px;
+    padding-top: 5px;
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.fixed-bottom i {
+    color: rgb(255, 255, 255);
+    padding-top: 10px;
+}
+
+.typografi {
+    font-family: "Playwrite IN", cursive;
+    font-optical-sizing: auto;
+    color: rgba(164, 136, 52, 0.47);
+}
+
+.pro {
+   background-color: rgb(249, 249, 249);
+   border-radius: 40px;
+}
+
+.pro img {
+    width: 270px;
+    height: auto;
+    display: flex;
+    align-items: center;
+}
+
+.infor {
+    background-color: rgba(55, 155, 168, 0.516);
+    border-radius: 10px;
+    padding: 5px 10px 5px 10px;
+}
+
+section {
+    margin-bottom: 10rem;
+}
+
+.ctg .button .row {
+    background-color: rgba(55, 155, 168, 0.516);
+}
+
+.category {
+    background-color: rgba(164, 136, 52, 0.47);
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.card img {
+    background-color: white;
+    border-radius: 5px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+}
+
+.tops .h3 {
+    margin-top: 10rem;
+}
+
+
+.left span{
+    background-color: rgb(160, 42, 42);
+    border-radius: 5px;
+}
+
+.see {
+    background-color: aliceblue;
+}
+
+.txt {
+    font-size: 15px;
+}
+
+.test .card{
+    background-color: rgba(55, 155, 168, 0.516);
+}
+
+
+/* @media (max-width: 767px) {
+
+}
+}
+
+@media (max-width: 575px) {
+
+}
+} */
+

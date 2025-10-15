@@ -1,0 +1,124 @@
+html,
+body {
+    margin-left: 0;
+    margin-right: 0;
+    position: relative;
+    height: 100%;
+}
+    
+.mySwiper2 {
+    height: 80%;
+    width: 100%;
+}
+
+.mySwiper {
+    height: 20%;
+    box-sizing: border-box;
+    padding: 10px 0;
+}
+
+.mySwiper .swiper-slide {
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+}
+
+.mySwiper .swiper-slide-thumb-active {
+    opacity: 1;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.swiper-button-next, .swiper-button-prev {
+    width: 30px ;
+    height: 30px ;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.swiper-button-next::after, .swiper-button-prev::after {
+    font-size: 16px;
+    color: rgba(164, 136, 52, 0.47); 
+}
+
+.container {
+    margin-top: 30px;
+    /* background-color: rgb(247, 247, 247); */
+    border-radius: 30px;
+}
+
+.row {
+    padding: 10px;
+    
+}
+
+.first {
+    background-color: rgba(55, 155, 168, 0.516);
+    border-radius: 30px;
+}
+
+.brand {
+    margin-top: 30px;
+    border-radius: 40px;
+    border-style: solid;
+    border-color: rgba(120, 120, 119, 0.365);
+    color: rgba(74, 74, 74, 0.769);
+    padding: 5px 40px 5px 40px;
+    margin-bottom: 0;
+}
+
+.blu {
+    color: rgba(55, 155, 168, 0.717);
+}
+
+.size button {
+    background-color: rgba(164, 136, 52, 0.47);
+    border-radius: 40px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.size button:hover {
+    transform: scale(1.10);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+    background-color: rgba(164, 136, 52, 0.703);
+}
+
+span {
+  font-family: "Playwrite IN", cursive;
+  font-optical-sizing: auto;
+}
+
+.bottom .btn {
+    background-color: rgba(55, 155, 168, 0.516);
+    border-radius: 40px;
+    padding: 15px 0px 15px 0px;
+    text-align: center;
+}
+
+.size2 button {
+    background-color: rgba(164, 136, 52, 0.703);
+    color: white;
+}
+
+.count small button{
+    margin: 0px;
+    background-color: rgba(55, 155, 168, 0.516);
+    border: none;
+    border-radius: 50%;
+}
+
+.tomb button {
+    margin-top: 0;
+    background-color: rgba(55, 155, 168, 0.516);
+    border-radius: 40px;
+    padding: 15px 0px 15px 0px;
+    text-align: center;
+}
